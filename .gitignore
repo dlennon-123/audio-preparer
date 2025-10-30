@@ -1,0 +1,9 @@
+.mypy_cache/
+.venv/
+.python-version
+.DS_Store
+converted/
+downloaded/
+processed/
+renamed/
+urls.txt
